@@ -1,1 +1,1 @@
-vless://4f802645-ef89-4ad4-8bb9-92304a7dafe5@210.0.244.253:443?fp=chrome&pbk=LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4&security=reality&sid=ccbf79e34616&sni=cloudflare.com&type=tcp#HK | 01
+vless://4f802645-ef89-4ad4-8bb9-92304a7dafe5@210.0.244.253:443?fp=chrome&pbk=LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4&security=reality&sid=ccbf79e34616&sni=cloudflare.com&spx=%2Fv%2F7zoz57sty3rne&type=tcp#HK | 01
