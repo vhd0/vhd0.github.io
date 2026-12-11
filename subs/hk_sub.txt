@@ -1,5 +1,2 @@
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#HK | 01
-trojan://UX82473651@still-goose.otter826.click:443?allowInsecure=1&sni=still-goose.otter826.click&type=tcp#HK | 02
-trojan://UX82473651@dear-cockatoo.otter826.click:443?type=tcp#HK | 03
-vless://35cbae61-ee10-4cb9-abb8-4950b35e9851@156.226.168.221:35193?flow=xtls-rprx-vision&fp=firefox&pbk=d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE&security=reality&sid=e8daed2d&sni=www.apple.com&type=tcp#HK | 04
-vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsIm5ldCI6IndzIiwicGF0aCI6IiIsInBvcnQiOiIzNTA0MyIsInBzIjoiSEsgfCAwNSIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ#HK | 05
+vless://35cbae61-ee10-4cb9-abb8-4950b35e9851@156.226.168.221:35193?flow=xtls-rprx-vision&fp=random&pbk=d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE&security=reality&sid=e8daed2d&sni=www.apple.com&type=tcp#HK | 01
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?type=tcp#HK | 02
